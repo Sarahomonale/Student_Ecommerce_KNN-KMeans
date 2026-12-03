@@ -1,0 +1,301 @@
+customer_id,fruit_spend_eur,snacks_spend_eur,drinks_spend_eur,cleaning_spend_eur,visits_per_month,customer_type,favorite_product
+C016,144.71,16.21,38.92,35.45,9,Fresh Food,Fresh fruit box
+C183,34.24,36.33,43.36,54.83,6,Home Essentials,Cleaning spray
+C235,84.88,39.95,34.13,14.37,4,Fresh Food,Granola
+C054,15.93,33.25,16.38,139.91,4,Home Essentials,Dish soap
+C101,47.56,73.76,51.06,22.18,2,Snack & Drinks,Potato chips
+C245,5.0,87.04,99.69,2.0,13,Snack & Drinks,Energy drink
+C258,5.0,40.52,22.05,86.59,6,Home Essentials,Paper towels
+C299,17.07,96.68,110.73,16.65,8,Snack & Drinks,Chocolate box
+C066,58.58,12.47,37.57,131.65,3,Home Essentials,Cleaning spray
+C250,87.23,16.51,30.52,20.79,5,Fresh Food,Fresh fruit box
+C094,129.12,31.74,89.78,36.56,8,Fresh Food,Organic vegetables
+C164,51.22,95.29,109.48,40.28,15,Snack & Drinks,Potato chips
+C289,112.4,3.0,55.68,40.26,13,Fresh Food,Fresh fruit box
+C219,59.93,17.04,25.7,130.56,6,Home Essentials,Paper towels
+C005,24.59,107.84,111.4,52.19,7,Snack & Drinks,Energy drink
+C178,78.08,35.8,14.71,35.62,12,Fresh Food,Greek yogurt
+C129,24.17,27.88,40.87,56.86,4,Home Essentials,Paper towels
+C237,30.65,13.63,18.62,106.56,1,Home Essentials,Dish soap
+C151,44.74,4.84,35.59,2.0,11,Fresh Food,Granola
+C074,11.14,69.16,69.35,24.86,13,Snack & Drinks,Cookies
+C192,43.8,37.96,20.5,102.9,7,Home Essentials,Cleaning spray
+C015,46.04,35.83,30.25,103.13,8,Home Essentials,Dish soap
+C004,119.25,25.04,16.01,20.36,10,Fresh Food,Organic vegetables
+C287,44.76,99.46,124.32,21.28,10,Snack & Drinks,Energy drink
+C143,55.98,136.64,63.41,13.25,10,Snack & Drinks,Energy drink
+C027,52.78,7.75,34.64,130.95,3,Home Essentials,Laundry detergent
+C173,5.0,78.06,81.78,14.0,11,Snack & Drinks,Potato chips
+C109,133.98,44.45,26.62,22.31,4,Fresh Food,Fresh fruit box
+C046,123.21,25.87,16.71,26.02,9,Fresh Food,Greek yogurt
+C139,88.51,10.98,62.26,24.18,8,Fresh Food,Greek yogurt
+C182,31.37,86.98,87.0,38.76,11,Snack & Drinks,Chocolate box
+C198,5.0,35.34,30.6,113.08,5,Home Essentials,Paper towels
+C267,33.72,5.61,18.95,178.37,7,Home Essentials,Paper towels
+C296,42.33,110.46,119.51,35.43,16,Snack & Drinks,Chocolate box
+C277,85.66,32.65,51.79,26.83,11,Fresh Food,Fresh fruit box
+C011,20.59,111.39,89.03,27.54,15,Snack & Drinks,Potato chips
+C098,45.8,60.82,112.98,5.59,11,Snack & Drinks,Chocolate box
+C118,100.14,27.12,41.18,12.94,7,Fresh Food,Granola
+C231,33.87,32.46,18.82,76.33,6,Home Essentials,Cleaning spray
+C291,19.65,35.17,9.16,69.7,4,Home Essentials,Cleaning spray
+C003,35.75,28.04,31.46,129.15,4,Home Essentials,Paper towels
+C067,157.31,18.29,26.3,32.28,11,Fresh Food,Fresh fruit box
+C272,22.75,110.56,72.08,34.53,10,Snack & Drinks,Energy drink
+C020,47.0,102.01,129.51,26.17,10,Snack & Drinks,Potato chips
+C065,48.38,81.82,129.01,50.11,13,Snack & Drinks,Cookies
+C025,77.43,3.0,20.38,41.1,4,Fresh Food,Greek yogurt
+C061,100.38,18.6,63.33,19.72,9,Fresh Food,Granola
+C214,114.36,8.9,41.04,2.0,9,Fresh Food,Greek yogurt
+C190,110.77,14.63,20.72,43.01,11,Fresh Food,Greek yogurt
+C276,54.53,25.48,10.9,116.07,6,Home Essentials,Laundry detergent
+C093,7.77,14.71,41.81,164.49,1,Home Essentials,Dish soap
+C285,19.03,40.34,38.4,81.0,6,Home Essentials,Paper towels
+C062,7.76,77.03,85.31,33.6,8,Snack & Drinks,Chocolate box
+C176,18.23,134.83,101.49,6.07,10,Snack & Drinks,Cookies
+C288,28.93,30.64,52.39,95.06,6,Home Essentials,Cleaning spray
+C140,55.57,143.23,71.48,21.77,6,Snack & Drinks,Chocolate box
+C211,106.22,24.43,45.11,39.05,8,Fresh Food,Granola
+C049,59.09,3.0,48.55,29.24,6,Fresh Food,Organic vegetables
+C082,99.73,5.09,40.82,17.82,5,Fresh Food,Granola
+C260,47.75,144.76,101.8,33.88,18,Snack & Drinks,Potato chips
+C252,11.12,65.16,15.6,168.95,6,Home Essentials,Paper towels
+C030,5.0,36.45,46.37,143.88,11,Home Essentials,Cleaning spray
+C216,31.72,22.2,39.33,119.08,4,Home Essentials,Laundry detergent
+C123,24.33,25.31,3.0,150.6,5,Home Essentials,Cleaning spray
+C241,96.78,15.81,38.32,36.03,13,Fresh Food,Fresh fruit box
+C019,95.06,30.76,20.99,11.25,2,Fresh Food,Organic vegetables
+C043,75.58,24.06,34.58,53.97,13,Fresh Food,Granola
+C072,36.5,38.19,56.96,54.68,2,Home Essentials,Paper towels
+C222,64.13,43.89,48.19,92.44,2,Home Essentials,Laundry detergent
+C271,123.26,37.89,28.75,31.65,10,Fresh Food,Granola
+C075,55.07,34.58,41.51,178.02,3,Home Essentials,Paper towels
+C292,104.14,44.91,33.8,31.01,5,Fresh Food,Fresh fruit box
+C136,134.14,32.45,60.84,11.37,12,Fresh Food,Fresh fruit box
+C153,27.4,35.09,28.72,114.96,3,Home Essentials,Laundry detergent
+C090,52.26,17.86,13.02,140.01,3,Home Essentials,Dish soap
+C013,67.79,13.31,58.69,18.51,9,Fresh Food,Greek yogurt
+C056,29.84,82.9,122.02,48.64,10,Snack & Drinks,Energy drink
+C221,25.85,156.22,91.7,30.01,6,Snack & Drinks,Chocolate box
+C024,39.25,49.86,36.82,175.95,4,Home Essentials,Cleaning spray
+C076,91.01,25.56,70.37,22.42,12,Fresh Food,Fresh fruit box
+C113,25.44,90.06,152.37,16.35,10,Snack & Drinks,Energy drink
+C052,78.26,44.12,61.64,28.57,9,Fresh Food,Organic vegetables
+C022,89.1,26.59,64.63,10.35,10,Fresh Food,Greek yogurt
+C058,121.3,13.07,36.72,31.19,6,Fresh Food,Granola
+C116,39.24,140.06,102.56,17.04,15,Snack & Drinks,Energy drink
+C034,154.99,44.05,48.12,45.12,6,Fresh Food,Greek yogurt
+C209,39.8,137.92,80.39,31.07,5,Snack & Drinks,Potato chips
+C038,36.82,113.01,99.79,27.1,14,Snack & Drinks,Energy drink
+C200,47.07,81.28,78.35,29.07,5,Snack & Drinks,Chocolate box
+C204,23.86,40.8,18.82,156.22,2,Home Essentials,Dish soap
+C138,30.2,14.4,18.54,136.98,6,Home Essentials,Cleaning spray
+C161,75.19,114.57,125.33,7.54,11,Snack & Drinks,Potato chips
+C105,44.86,33.24,29.68,115.09,5,Home Essentials,Dish soap
+C225,14.61,50.53,51.37,139.04,7,Home Essentials,Dish soap
+C033,49.14,16.09,3.0,169.6,4,Home Essentials,Cleaning spray
+C193,71.7,22.61,45.19,30.63,11,Fresh Food,Organic vegetables
+C269,37.73,128.6,75.12,2.0,17,Snack & Drinks,Potato chips
+C279,5.0,3.75,31.82,122.29,6,Home Essentials,Cleaning spray
+C031,129.43,12.87,80.62,13.27,10,Fresh Food,Fresh fruit box
+C044,68.51,77.92,112.15,35.18,12,Snack & Drinks,Chocolate box
+C050,5.0,116.54,96.77,34.04,16,Snack & Drinks,Chocolate box
+C064,96.48,23.59,51.32,25.83,1,Fresh Food,Fresh fruit box
+C047,46.78,108.98,89.54,23.1,11,Snack & Drinks,Chocolate box
+C230,20.21,94.69,111.65,30.54,6,Snack & Drinks,Energy drink
+C006,6.09,31.62,11.95,167.25,7,Home Essentials,Paper towels
+C243,5.0,28.62,11.74,91.73,9,Home Essentials,Laundry detergent
+C167,49.92,121.67,84.8,42.16,3,Snack & Drinks,Cookies
+C028,145.28,35.27,37.53,31.06,5,Fresh Food,Greek yogurt
+C120,20.52,17.07,31.43,31.49,5,Home Essentials,Dish soap
+C060,31.93,20.85,26.99,116.6,3,Home Essentials,Cleaning spray
+C036,28.95,23.46,47.01,132.5,5,Home Essentials,Cleaning spray
+C206,34.48,140.19,110.14,36.31,8,Snack & Drinks,Potato chips
+C152,26.28,110.22,73.2,6.31,2,Snack & Drinks,Energy drink
+C262,157.94,21.55,22.04,2.0,10,Fresh Food,Organic vegetables
+C246,40.78,22.74,40.11,91.66,3,Home Essentials,Laundry detergent
+C029,24.46,109.06,75.55,36.59,4,Snack & Drinks,Energy drink
+C122,39.28,93.08,71.71,27.71,14,Snack & Drinks,Potato chips
+C159,25.95,32.0,31.09,153.94,6,Home Essentials,Paper towels
+C157,153.41,52.88,29.71,10.4,6,Fresh Food,Fresh fruit box
+C110,48.66,134.8,117.71,15.98,16,Snack & Drinks,Potato chips
+C132,12.62,31.94,59.52,100.66,6,Home Essentials,Cleaning spray
+C189,43.76,11.65,15.55,165.33,7,Home Essentials,Paper towels
+C037,66.43,5.11,43.93,29.22,8,Fresh Food,Fresh fruit box
+C146,38.91,108.91,116.89,38.41,15,Snack & Drinks,Energy drink
+C018,5.0,3.0,9.93,127.75,9,Home Essentials,Cleaning spray
+C078,51.75,43.71,20.37,140.18,3,Home Essentials,Paper towels
+C137,32.99,130.93,27.35,37.28,11,Snack & Drinks,Energy drink
+C080,11.85,122.65,124.43,21.59,11,Snack & Drinks,Chocolate box
+C097,124.92,6.72,35.09,57.45,8,Fresh Food,Fresh fruit box
+C115,117.07,28.57,15.83,18.98,8,Fresh Food,Granola
+C111,42.62,27.14,45.99,71.05,4,Home Essentials,Laundry detergent
+C179,23.9,151.42,127.77,22.1,10,Snack & Drinks,Chocolate box
+C007,134.58,13.72,48.95,19.7,7,Fresh Food,Organic vegetables
+C238,100.25,24.51,34.71,29.92,9,Fresh Food,Greek yogurt
+C280,64.87,6.53,23.02,34.88,9,Fresh Food,Fresh fruit box
+C053,5.0,178.09,119.49,25.76,10,Snack & Drinks,Energy drink
+C239,58.29,114.03,114.42,12.27,11,Snack & Drinks,Potato chips
+C281,8.87,91.71,104.48,23.68,14,Snack & Drinks,Chocolate box
+C174,26.13,22.87,3.0,120.05,3,Home Essentials,Cleaning spray
+C035,43.31,143.08,114.13,19.73,1,Snack & Drinks,Cookies
+C092,41.24,153.23,145.39,34.3,6,Snack & Drinks,Potato chips
+C223,97.24,27.8,48.43,27.18,12,Fresh Food,Granola
+C251,15.98,56.78,141.99,44.87,13,Snack & Drinks,Potato chips
+C181,99.3,3.0,17.78,21.63,14,Fresh Food,Fresh fruit box
+C148,101.0,36.05,48.65,15.93,6,Fresh Food,Fresh fruit box
+C130,118.54,20.14,49.9,24.91,11,Fresh Food,Organic vegetables
+C059,11.72,114.44,116.94,13.35,7,Snack & Drinks,Cookies
+C191,7.71,91.29,93.53,36.99,9,Snack & Drinks,Energy drink
+C217,98.26,6.84,36.44,33.88,8,Fresh Food,Granola
+C264,25.22,40.58,22.21,99.46,3,Home Essentials,Cleaning spray
+C083,30.05,115.07,91.67,10.61,6,Snack & Drinks,Potato chips
+C144,32.15,19.81,31.47,156.05,8,Home Essentials,Laundry detergent
+C180,34.56,5.64,30.39,70.46,4,Home Essentials,Dish soap
+C188,47.79,153.77,132.29,33.92,11,Snack & Drinks,Chocolate box
+C213,5.0,13.62,24.98,107.21,2,Home Essentials,Cleaning spray
+C248,35.15,115.87,105.41,2.0,8,Snack & Drinks,Chocolate box
+C208,70.75,18.96,35.38,7.9,7,Fresh Food,Fresh fruit box
+C160,58.82,13.42,16.46,39.48,3,Fresh Food,Organic vegetables
+C091,71.35,40.65,44.89,2.0,5,Fresh Food,Organic vegetables
+C229,75.44,27.55,18.24,50.03,2,Fresh Food,Greek yogurt
+C063,15.85,3.0,25.86,134.0,6,Home Essentials,Laundry detergent
+C286,90.71,5.57,63.5,13.41,2,Fresh Food,Granola
+C150,13.47,6.88,53.62,140.17,5,Home Essentials,Cleaning spray
+C023,46.97,124.9,122.84,15.67,7,Snack & Drinks,Chocolate box
+C294,50.26,19.02,43.58,51.16,3,Home Essentials,Paper towels
+C158,53.34,77.41,117.17,2.0,15,Snack & Drinks,Energy drink
+C126,33.54,32.8,36.06,119.57,6,Home Essentials,Laundry detergent
+C103,75.16,27.73,85.47,35.88,2,Fresh Food,Granola
+C071,5.0,111.39,97.91,27.59,8,Snack & Drinks,Energy drink
+C147,24.11,34.24,26.0,113.67,7,Home Essentials,Laundry detergent
+C121,111.93,36.73,28.48,5.24,10,Fresh Food,Greek yogurt
+C134,30.31,110.75,90.49,29.65,7,Snack & Drinks,Cookies
+C131,71.15,155.62,118.73,41.32,9,Snack & Drinks,Chocolate box
+C273,5.0,22.92,29.94,103.46,3,Home Essentials,Dish soap
+C197,42.17,98.32,94.99,22.48,4,Snack & Drinks,Cookies
+C002,23.07,120.51,89.58,19.39,13,Snack & Drinks,Cookies
+C169,127.55,22.44,48.85,2.0,12,Fresh Food,Granola
+C133,72.57,8.75,51.72,17.01,6,Fresh Food,Organic vegetables
+C081,5.0,16.17,3.0,185.26,6,Home Essentials,Cleaning spray
+C295,118.27,3.0,40.84,28.53,6,Fresh Food,Fresh fruit box
+C040,127.46,10.88,38.99,29.04,6,Fresh Food,Organic vegetables
+C268,93.92,37.58,34.4,23.31,4,Fresh Food,Granola
+C232,116.85,18.38,56.2,81.34,8,Fresh Food,Granola
+C032,12.29,151.07,104.51,32.14,7,Snack & Drinks,Cookies
+C021,35.79,36.31,53.66,98.34,1,Home Essentials,Cleaning spray
+C234,14.87,14.34,20.92,123.44,2,Home Essentials,Dish soap
+C171,13.08,3.0,37.37,114.69,5,Home Essentials,Dish soap
+C266,31.81,139.88,113.0,26.77,1,Snack & Drinks,Cookies
+C085,89.59,55.93,44.4,12.23,2,Fresh Food,Granola
+C026,69.03,135.71,138.98,7.14,1,Snack & Drinks,Energy drink
+C282,24.23,13.8,53.14,155.84,6,Home Essentials,Laundry detergent
+C244,85.33,46.88,38.6,9.3,8,Fresh Food,Granola
+C187,39.15,16.65,45.0,19.38,4,Fresh Food,Granola
+C095,40.6,96.76,69.62,29.75,15,Snack & Drinks,Energy drink
+C168,42.03,34.64,28.96,119.08,5,Home Essentials,Laundry detergent
+C207,24.51,39.16,45.43,152.28,3,Home Essentials,Paper towels
+C185,37.51,108.94,93.92,43.8,8,Snack & Drinks,Cookies
+C086,57.11,117.4,40.42,2.0,10,Snack & Drinks,Chocolate box
+C227,15.31,76.09,110.76,14.8,11,Snack & Drinks,Chocolate box
+C077,20.02,125.76,112.35,31.53,13,Snack & Drinks,Energy drink
+C218,21.75,110.9,94.94,52.58,5,Snack & Drinks,Potato chips
+C100,78.74,40.74,65.59,31.72,11,Fresh Food,Fresh fruit box
+C125,5.0,121.78,95.27,39.17,18,Snack & Drinks,Chocolate box
+C108,29.03,3.0,49.64,101.52,3,Home Essentials,Paper towels
+C068,17.61,126.12,61.79,10.64,7,Snack & Drinks,Chocolate box
+C259,126.7,3.0,50.72,18.85,6,Fresh Food,Greek yogurt
+C048,41.17,61.85,47.66,77.66,5,Home Essentials,Laundry detergent
+C270,32.86,15.16,18.38,152.34,4,Home Essentials,Laundry detergent
+C249,45.4,24.32,45.21,138.47,1,Home Essentials,Dish soap
+C099,19.93,29.33,31.72,131.77,4,Home Essentials,Paper towels
+C298,97.64,24.36,41.59,16.06,6,Fresh Food,Granola
+C186,5.0,24.57,52.27,70.63,6,Home Essentials,Laundry detergent
+C045,63.15,67.07,50.63,144.9,3,Home Essentials,Dish soap
+C247,107.07,27.07,37.5,49.24,7,Fresh Food,Fresh fruit box
+C128,28.8,84.67,109.79,38.29,15,Snack & Drinks,Cookies
+C201,35.16,16.34,12.54,105.42,3,Home Essentials,Paper towels
+C224,33.65,142.49,78.67,28.11,8,Snack & Drinks,Potato chips
+C242,24.51,117.92,122.46,58.88,12,Snack & Drinks,Energy drink
+C210,27.73,18.36,17.84,130.55,3,Home Essentials,Dish soap
+C170,38.49,109.58,83.16,34.2,7,Snack & Drinks,Chocolate box
+C194,29.33,120.43,104.01,32.23,5,Snack & Drinks,Energy drink
+C195,51.57,35.81,43.09,105.54,5,Home Essentials,Laundry detergent
+C051,21.23,36.03,30.52,108.11,5,Home Essentials,Laundry detergent
+C009,37.1,39.8,72.3,97.89,10,Home Essentials,Laundry detergent
+C256,94.12,7.63,16.11,2.56,8,Fresh Food,Organic vegetables
+C261,24.84,12.17,40.44,142.98,4,Home Essentials,Dish soap
+C293,5.0,78.06,76.94,54.39,5,Snack & Drinks,Cookies
+C096,42.74,23.36,62.37,130.87,6,Home Essentials,Paper towels
+C055,128.28,25.19,42.3,75.37,10,Fresh Food,Fresh fruit box
+C142,145.11,13.11,18.25,50.57,7,Fresh Food,Organic vegetables
+C300,38.53,26.46,77.04,90.11,8,Home Essentials,Paper towels
+C119,19.28,73.2,99.65,20.7,4,Snack & Drinks,Potato chips
+C089,32.23,120.8,116.67,4.59,12,Snack & Drinks,Energy drink
+C088,116.39,12.64,20.77,37.41,4,Fresh Food,Granola
+C154,41.26,10.43,27.47,19.86,9,Fresh Food,Granola
+C215,16.96,72.59,120.97,29.35,14,Snack & Drinks,Energy drink
+C263,51.21,76.45,107.56,16.01,10,Snack & Drinks,Cookies
+C162,14.99,25.58,61.03,164.52,6,Home Essentials,Dish soap
+C104,77.85,116.74,126.74,40.76,15,Snack & Drinks,Chocolate box
+C278,19.62,155.46,110.47,24.37,3,Snack & Drinks,Potato chips
+C166,54.24,22.93,45.98,32.31,2,Fresh Food,Organic vegetables
+C212,46.91,115.67,73.3,24.7,7,Snack & Drinks,Potato chips
+C079,107.47,9.43,49.49,75.43,12,Fresh Food,Organic vegetables
+C070,127.73,33.43,52.26,50.1,5,Fresh Food,Greek yogurt
+C112,104.73,57.75,42.97,33.86,4,Fresh Food,Greek yogurt
+C240,21.85,3.0,7.58,135.96,5,Home Essentials,Dish soap
+C073,143.01,36.12,50.69,23.44,7,Fresh Food,Granola
+C155,25.34,116.35,125.9,44.95,13,Snack & Drinks,Chocolate box
+C008,45.66,117.72,80.93,9.79,16,Snack & Drinks,Potato chips
+C102,5.0,19.64,19.48,140.64,4,Home Essentials,Dish soap
+C165,11.25,18.75,37.41,168.64,6,Home Essentials,Paper towels
+C202,141.87,37.11,45.44,18.15,7,Fresh Food,Fresh fruit box
+C175,100.84,15.51,48.49,27.27,10,Fresh Food,Fresh fruit box
+C253,80.63,14.36,30.84,17.57,4,Fresh Food,Fresh fruit box
+C156,56.4,34.56,7.83,156.17,3,Home Essentials,Paper towels
+C257,17.9,115.3,60.47,7.88,13,Snack & Drinks,Chocolate box
+C010,85.13,51.28,51.23,17.38,11,Fresh Food,Organic vegetables
+C228,23.44,28.55,34.5,135.76,8,Home Essentials,Cleaning spray
+C163,156.26,3.0,42.66,21.9,12,Fresh Food,Fresh fruit box
+C012,52.05,20.67,15.26,91.91,3,Home Essentials,Dish soap
+C205,84.48,3.0,53.76,8.1,6,Fresh Food,Granola
+C127,134.33,14.26,68.41,36.1,9,Fresh Food,Organic vegetables
+C145,84.46,23.52,35.97,6.4,11,Fresh Food,Greek yogurt
+C087,45.15,31.12,35.69,158.34,8,Home Essentials,Laundry detergent
+C203,30.75,109.88,98.99,3.45,17,Snack & Drinks,Chocolate box
+C149,42.53,126.73,90.97,42.13,10,Snack & Drinks,Potato chips
+C290,8.15,197.82,71.61,10.32,12,Snack & Drinks,Cookies
+C220,108.9,46.7,78.2,33.42,10,Fresh Food,Greek yogurt
+C124,139.02,3.49,29.93,28.08,7,Fresh Food,Fresh fruit box
+C014,32.22,63.26,79.23,59.07,8,Snack & Drinks,Cookies
+C297,19.74,31.48,13.96,143.65,4,Home Essentials,Cleaning spray
+C135,27.97,45.3,27.23,47.88,4,Home Essentials,Paper towels
+C141,58.52,35.65,27.96,113.2,6,Home Essentials,Cleaning spray
+C117,29.34,34.3,19.26,117.04,7,Home Essentials,Laundry detergent
+C107,44.32,109.09,86.99,3.21,7,Snack & Drinks,Chocolate box
+C255,19.92,27.1,35.59,196.98,2,Home Essentials,Cleaning spray
+C265,131.92,13.2,46.54,6.74,1,Fresh Food,Granola
+C196,104.61,29.93,43.07,2.0,7,Fresh Food,Organic vegetables
+C039,18.25,40.8,44.45,127.37,4,Home Essentials,Cleaning spray
+C114,38.16,7.83,44.49,146.73,5,Home Essentials,Laundry detergent
+C057,55.5,27.32,3.0,103.1,3,Home Essentials,Laundry detergent
+C226,138.27,13.57,34.77,33.15,5,Fresh Food,Organic vegetables
+C001,84.38,30.61,7.66,50.33,10,Fresh Food,Granola
+C283,129.58,47.23,60.84,54.74,6,Fresh Food,Greek yogurt
+C233,37.82,87.77,75.43,49.72,18,Snack & Drinks,Cookies
+C017,5.56,93.41,91.3,9.34,13,Snack & Drinks,Cookies
+C042,17.8,34.58,29.62,100.67,4,Home Essentials,Paper towels
+C275,5.47,121.18,112.24,34.09,9,Snack & Drinks,Energy drink
+C254,11.02,132.57,91.04,24.82,10,Snack & Drinks,Potato chips
+C274,106.18,19.88,51.8,25.54,10,Fresh Food,Organic vegetables
+C041,17.23,68.57,69.52,2.0,8,Snack & Drinks,Potato chips
+C106,71.83,22.79,37.35,29.73,7,Fresh Food,Granola
+C172,86.59,29.81,20.72,26.15,7,Fresh Food,Organic vegetables
+C084,47.78,4.94,21.17,118.8,5,Home Essentials,Cleaning spray
+C199,124.6,39.2,31.11,25.37,5,Fresh Food,Granola
+C284,53.1,99.91,53.59,15.64,14,Snack & Drinks,Potato chips
+C177,28.6,48.05,26.73,174.27,7,Home Essentials,Laundry detergent
+C184,115.33,39.55,44.65,39.05,4,Fresh Food,Fresh fruit box
+C236,7.71,105.71,117.81,30.22,11,Snack & Drinks,Cookies
+C069,19.62,26.87,66.2,153.04,5,Home Essentials,Laundry detergent
